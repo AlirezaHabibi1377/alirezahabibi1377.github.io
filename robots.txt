@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alirezahabibi1377.github.io/sitemap.xml
